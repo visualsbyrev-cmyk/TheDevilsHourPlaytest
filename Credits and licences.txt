@@ -1,0 +1,16 @@
+THE DEVIL'S HOUR
+
+The Devil's Hour uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the
+United States of America and elsewhere. Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+The people are made with MetaHuman by Epic Games.
+
+Furniture, surfaces, plants and skies: Poly Haven (polyhaven.com), public domain (CC0). Thank you.
+
+Sounds: made from recordings in the public domain.
+
+The buildings stand on real ones, after measured drawings of the Historic American Buildings Survey (Library of Congress,
+public domain): the asylum after the Garfield building of St. Elizabeths Hospital in Washington (DC-349-Z), Arden House
+after Wilderstein in Rhinebeck, New York (NY-5629), Harrow Point after the Philadelphia Naval Hospital (PA-6206-A). The names, the companies and everything that happens in them are
+made up.
+
+Letters: Roboto by Google, Apache License 2.0 (www.apache.org/licenses/LICENSE-2.0).
