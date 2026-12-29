@@ -9,13 +9,13 @@ This page only holds the installer for friends who are testing the game.
 | | |
 |---|---|
 | ![The mansion's yard](mansion-yard.jpg) | ![The hospital's lobby](hospital-lobby.jpg) |
-| ![The Sleepy Moon Motel](motel.jpg) | ![A cabin at Camp Screech Owl](camp.jpg) |
+| ![The asylum](asylum.jpg) | ![A cabin at Camp Screech Owl](camp.jpg) |
 
 If you are the monster, you walk through walls. You see the building the way a bat hears it, and everybody in it glows red:
 
 ![The monster's view](monster.jpg)
 
-Five places, each after a real one, each with its own job: an asylum, a mansion on the river, a naval hospital, a motel by the sea and a summer camp in the woods.
+Four places, each after a real one, each with its own job: an asylum, a mansion on the river, a naval hospital and a summer camp in the woods.
 
 ## What you need
 
